@@ -73,7 +73,7 @@ HTMLのなかに `%E2%96%B3` と書かれていたのをwgetは `%E7%AC%86%EF%BD
 
 AIに質問したら答えがみつかった。wgetのオプションのひとつ `--no-iri` を指定せよ。
 
-- link:https://www.gnu.org/software/wget/manual/wget.html[GNE wget manual]
+- link:https://www.gnu.org/software/wget/manual/wget.html[GNU wget manual]
 
 > ‘--no-iri’
 

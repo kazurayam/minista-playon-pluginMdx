@@ -191,7 +191,7 @@ ministaドキュメントの下記の箇所を参照した。
     ---
 
 
-    ## △△△疾患フォーラム2025
+    ## {title}
 
     - 日時：2025年11月8日（土曜）17：00～18：00
     - 会場：******ホテル３F『サファイア』
@@ -298,7 +298,7 @@ package.jsonに1行挿入した。
 コマンドラインで起動するとこうなる。
 
     $ cd my-minista-project
-    $ bun run publish
+    $ bun run handout
     $ bun src/utils/copyHandouts.ts
     copied 2 files
 
@@ -444,7 +444,7 @@ HTMLのなかに `%E2%96%B3` と書かれていたのをwgetは `%E7%AC%86%EF%BD
 
 AIに質問したら答えがみつかった。wgetのオプションのひとつ `--no-iri` を指定せよ。
 
-- [GNE wget manual](https://www.gnu.org/software/wget/manual/wget.html)
+- [GNU wget manual](https://www.gnu.org/software/wget/manual/wget.html)
 
 > ‘--no-iri’
 

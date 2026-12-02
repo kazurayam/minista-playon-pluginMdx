@@ -75,7 +75,7 @@ package.jsonに1行挿入した。
 [source,json]
 ----
 $ cd my-minista-project
-$ bun run publish
+$ bun run handout
 $ bun src/utils/copyHandouts.ts
 copied 2 files
 ----
